@@ -1,0 +1,1 @@
+A database index speeds up queries. A normalized schema reduces duplicate data.
